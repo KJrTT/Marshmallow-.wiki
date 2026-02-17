@@ -1,13 +1,13 @@
 # Модуль 1. Контекст и предпосылки
-#### 1. [Ограничение стандартного Python](https://github.com/KJrTT/Marshmallow-/wiki/)
-#### 2. [Решения от Functools](https://github.com/KJrTT/Marshmallow-/wiki/)
+#### 1. [Ограничения стандартных средств](https://github.com/KJrTT/Marshmallow-/wiki/Ограничения-стандартных-средств)
+#### 2. [Решения, которая предоставляет библиотека](https://github.com/KJrTT/Marshmallow-/wiki/Решения,-которая-предоставляет-библиотека)
 #### 3. [«Инженерная грамотность» в контексте `Marshmallow`](https://github.com/KJrTT/Marshmallow-/wiki/Понятие-«инженерной---визуальной-грамотности»-в-контексте-инструмента-Marshmallow)
 #### 4. [Примеры применения в реальных проектах](https://github.com/KJrTT/Marshmallow-/wiki/Примеры-применения-в-реальных-проектах)
 
 # Модуль 2. Основные возможности
-#### 5. [Центральный объект и архитектурные идеи](https://github.com/KJrTT/Marshmallow-/wiki/)
-#### 6. [Ключевые механизмы](https://github.com/KJrTT/Marshmallow-/wiki/)
-#### 7. [Работа со структурированными данными](https://github.com/KJrTT/Marshmallow-/wiki/)
+#### 5. [Центральные объекты и архитектуры](https://github.com/KJrTT/Marshmallow-/wiki/Центральные-объекты-и-архитектуры)
+#### 6. [Ключевые механизмы](https://github.com/KJrTT/Marshmallow-/wiki/Ключевые-механизмы-работы,-возможности,-принципы-использования)
+#### 7. [Работа со структурированными данными](https://github.com/KJrTT/Marshmallow-/wiki/Работа-со-структурированными-данными)
 #### 8. [Интерактивные элементы / автоматизация](https://github.com/KJrTT/Marshmallow-/wiki/Интерактивные-элементы---автоматизация)
 #### 9. [Обработка ошибок и отладка](https://github.com/KJrTT/Marshmallow-/wiki/Обработка-ошибок-и-отладка)
 #### 10. [Композиция и организация результата](https://github.com/KJrTT/Marshmallow-/wiki/Композиция-и-организация-результата)
